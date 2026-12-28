@@ -6,7 +6,8 @@
   "posted": "2026-11-27",
   "date": "2026년 11월 25일 - 11월 27일 · 경주화백컨벤션센터(HICO)",
   "title": "2026 대한의료정보학회 추계학술대회 참석",
-  "hero": "2026대한의료추계_배너.png",
+  "hero": "2026대한의료추계_단체.jpeg",
+  "heroWidth": "480px",
   "blocks": [
     {
       "p": [
@@ -24,6 +25,9 @@
         "Prescreen 팀의 김군협 학생은 <b>「제한된 확인 횟수와 환자 제약을 고려한 상호작용형 임상시험 사전선별: ClarifyTrial」</b>을 주제로 포스터를 발표했으며, 조다윗 연구원이 현장에서 발표를 함께 지원했습니다.",
         "이번 학회는 Challenge에서 시작된 학생들의 연구가 학술 무대로 이어지는 의미 있는 자리였으며, 의료 현장에서 신뢰받고 활용될 수 있는 AI를 만들기 위해 필요한 요소들을 다시 한 번 생각해 볼 수 있는 계기가 되었습니다. 자세한 참석 후기는 Newsletter에서 확인하실 수 있습니다."
       ]
+    },
+    {
+      "p": "<img src=\"images/conferences/2026대한의료추계_포스터.jpeg\" alt=\"ClarifyTrial 포스터 발표 현장\" style=\"display:block;width:360px;max-width:100%;height:auto;margin:0 auto;border-radius:8px\"><span style=\"display:block;text-align:center;font-size:14px;color:var(--steel);margin-top:10px\">Prescreen 팀의 ClarifyTrial 포스터 발표 현장 (26F-P1-20)</span>"
     }
   ]
 }
