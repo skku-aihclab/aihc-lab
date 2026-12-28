@@ -6,7 +6,8 @@
   "posted": "2026-12-02",
   "date": "2026년 11월 29일 - 12월 2일 · 부산 BPEX(부산항국제전시컨벤션센터)",
   "title": "APIEMS 2026 참가",
-  "hero": "",
+  "hero": "2026APIEMS_발표.jpeg",
+  "heroWidth": "360px",
   "blocks": [
     {
       "p": [
@@ -16,7 +17,8 @@
     },
     {
       "p": [
-        "신민영 연구원은 다양한 세션에 참석하며 여러 나라의 연구자들과 교류했으며, 이번 학회는 산업공학 분야의 국제적인 연구 흐름을 살펴보고 연구실의 헬스케어 AI 연구를 보다 넓은 최적화·의사결정 문제의 관점에서 바라볼 수 있는 계기가 되었습니다. 자세한 참석 후기는 Newsletter에서 확인하실 수 있습니다."
+        "신민영 연구원은 <b>“Adaptive Clinical Measurement Scheduling for Sedated Intracerebral Hemorrhage Patients: A Model-Based Offline Constrained Reinforcement Learning Approach”</b>를 주제로 진정 상태의 뇌내출혈 환자에게 필요한 임상 측정 일정을 모델 기반 오프라인 제약 강화학습으로 적응적으로 결정하는 연구를 발표했습니다. 이 연구는 APIEMS 2026 <b>Best Paper</b>로 선정되어, 국제 학술지 <i>International Journal of Production Research (IJPR)</i>의 APIEMS 2026 연계 특별호 “AI-Driven Decision Making under Uncertain Environments”에 확장 논문을 투고하도록 추천받았습니다.",
+        "또한 다양한 세션에 참석하며 여러 나라의 연구자들과 교류했으며, 이번 학회는 산업공학 분야의 국제적인 연구 흐름을 살펴보고 연구실의 헬스케어 AI 연구를 보다 넓은 최적화·의사결정 문제의 관점에서 바라볼 수 있는 계기가 되었습니다. 자세한 참석 후기는 Newsletter에서 확인하실 수 있습니다."
       ]
     }
   ]
