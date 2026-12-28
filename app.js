@@ -26,8 +26,8 @@ function fmtDate(s) {
 
 /* ---------- People ---------- */
 const memberMap = {};
-const GROUP_LABEL = { masters: 'Master Student', undergraduate: 'Undergraduate Student', parttime: 'Part-time Master Student', alumni: 'Alumni' };
-const GROUP_GRID = { masters: 'masterGrid', undergraduate: 'ugGrid', parttime: 'ptGrid', alumni: 'alumniGrid' };
+const GROUP_LABEL = { integrated: 'Integrated M.S.–Ph.D. Student', masters: 'Master Student', undergraduate: 'Undergraduate Student', parttime: 'Part-time Master Student', alumni: 'Alumni' };
+const GROUP_GRID = { integrated: 'integratedGrid', masters: 'masterGrid', undergraduate: 'ugGrid', parttime: 'ptGrid', alumni: 'alumniGrid' };
 /* 멤버 파일(data/members/*.json)들을 group 필드 기준으로 분류해 카드 렌더 + 상세용 lookup 등록 */
 function setupMembers(arr) {
   const buckets = {};
@@ -54,7 +54,7 @@ function memberRole(m) {
   return m.role || m._group || '';
 }
 /* 입학 시점(admit: "YYYY-spring"|"YYYY-fall") 기준으로 현재 석사 학기 자동 계산.
-   봄학기=3~8월, 가을학기=9~12월(1~2월은 직전 가을). 석사는 최대 4학기. */
+   봄학기=3~8월, 가을학기=9~12월(1~2월은 직전 가을). 석사는 최대 4학기, 석박사통합(group: integrated)은 최대 8학기. */
 function semIndex(year, month) {
   if (month >= 3 && month <= 8) return year * 2;      // 봄학기
   if (month >= 9) return year * 2 + 1;                // 가을학기
@@ -67,8 +67,9 @@ function masterTerm(m) {
   const d = new Date();
   const n = semIndex(d.getFullYear(), d.getMonth() + 1) - admitIdx + 1;
   if (n < 1) return '입학 예정';
-  if (n > 4) return '수료';
-  return `석사 ${n}학기`;
+  const integrated = m.group === 'integrated';
+  if (n > (integrated ? 8 : 4)) return '수료';
+  return `${integrated ? '석박사통합' : '석사'} ${n}학기`;
 }
 /* 카드: 클릭 전에도 사진·이름·지위·기간·관심사·학력·이메일을 모두 표시 (클릭 시 블로그 본문 추가) */
 const pc = p => {
@@ -300,7 +301,8 @@ function openArticle(type, id) {
       </div>`;
     }).join('');
   }
-  const hero = n.hero ? `<div class="imgbox"><img src="images/${f}/${enc(n.hero)}" alt="" onerror="this.parentElement.classList.add('noimg');this.remove()"></div>` : '';
+  /* heroWidth(예: "480px")를 주면 글 상세에서 대표 이미지를 그 폭으로 작게, 가운데 정렬로 표시 (카드 썸네일은 그대로) */
+  const hero = n.hero ? `<div class="imgbox"${n.heroWidth ? ` style="max-width:${n.heroWidth};margin-left:auto;margin-right:auto"` : ''}><img src="images/${f}/${enc(n.hero)}" alt="" onerror="this.parentElement.classList.add('noimg');this.remove()"></div>` : '';
   const ext = n.link && !n.link.startsWith('mailto:');
   const link = n.link ? `<p style="margin-top:28px"><a class="btn btn-cobalt" href="${n.link}"${ext ? ' target="_blank" rel="noopener"' : ''}>${n.linkText || '바로가기 →'}</a></p>` : '';
   /* 첨부파일 — files/<섹션폴더>/<글id>/<파일명>. 항목: "파일.pdf" 또는 {file,label} */

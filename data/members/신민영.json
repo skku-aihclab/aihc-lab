@@ -1,16 +1,16 @@
 {
   "id": "신민영",
-  "group": "masters",
+  "group": "integrated",
   "ko": "신민영",
   "en": "Minyoung Shin",
   "init": "MS",
   "img": "신민영.png",
-  "degree": "석사과정",
+  "degree": "석박사통합과정",
   "admit": "2025-spring",
   "email": "ericashin1@g.skku.edu",
   "education": [
     "B.S in Statistics, Sungkyunkwan University (2021 - 2025)",
-    "M.S in Industrial Engineering, Sungkyunkwan University(2025 – Present)"
+    "Integrated M.S.–Ph.D. in Industrial Engineering, Sungkyunkwan University (2025 – Present)"
   ],
   "ri": [
     "Healthcare AI",
