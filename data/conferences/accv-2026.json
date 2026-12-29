@@ -1,0 +1,24 @@
+{
+  "id": "accv-2026",
+  "tag": "Conference",
+  "venue": "ACCV 2026 (18th Asian Conference on Computer Vision)",
+  "term": "2026 · Fall",
+  "posted": "2026-12-18",
+  "date": "2026년 12월 14일 - 12월 18일 · 일본 오사카 Grand Cube Osaka",
+  "title": "ACCV 2026 (18th Asian Conference on Computer Vision) 참가",
+  "hero": "",
+  "blocks": [
+    {
+      "p": [
+        "AIHC Lab 신민영 연구원이 2026년 12월 14일부터 12월 18일까지 일본 오사카 Grand Cube Osaka에서 개최된 <b>ACCV 2026 (18th Asian Conference on Computer Vision)</b>에 참가했습니다.",
+        "ACCV는 아시아 컴퓨터비전 연맹(AFCV)이 주관하는 컴퓨터비전 분야의 대표적인 국제학술대회로, 올해는 12월 14일과 15일에 워크숍과 튜토리얼이, 16일부터 18일까지 본 학술 프로그램이 진행되었습니다."
+      ]
+    },
+    {
+      "p": [
+        "신민영 연구원은 ACCV 2026의 <b>Workshop on MM4SciReal</b>에서 <b>“Task-Level Selection as a Strong Baseline for Routing Heterogeneous Molecular Experts”</b>를 주제로, 서로 다른 분자 전문가 모델들 가운데 과제 단위로 적합한 모델을 선택하는 방식이 이종 전문가 라우팅의 강력한 베이스라인이 될 수 있음을 보인 연구를 발표했습니다.",
+        "이번 학회는 컴퓨터비전과 멀티모달 AI 분야의 최신 연구 흐름을 살펴보고, 연구실의 AI 연구를 과학·의료 데이터 전반으로 확장해 볼 수 있는 계기가 되었습니다. 자세한 참석 후기는 Newsletter에서 확인하실 수 있습니다."
+      ]
+    }
+  ]
+}
