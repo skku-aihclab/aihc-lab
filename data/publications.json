@@ -203,6 +203,108 @@
       "v": "Asian Conf. on Computer Vision (ACCV) Workshop on MM4SciReal, Osaka, Japan"
     },
     {
+      "y": "2026",
+      "a": "M. Shin, S. Lee",
+      "t": "모델 기반 오프라인 제약 강화학습을 활용한 진정 상태 뇌내출혈 환자의 임상검사 스케줄링",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Fall Conference, Busan, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "H. Park, J. Kang, Y. Jo, S. Lee",
+      "t": "제조 온톨로지 확장을 위한 IOF Core와 eCl@ss 간 객체 및 속성의 의미적 매핑 연구",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Fall Conference, Busan, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "M. Shin, C. Kim, S.-H. Shin, S. Lee",
+      "t": "Adaptive Clinical Measurement Scheduling for Sedated Intracerebral Hemorrhage Patients: A Model-Based Offline Constrained Reinforcement Learning Approach",
+      "v": "Asia-Pacific Industrial Engineering and Management Systems Conf. (APIEMS), Busan, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "G. Kim, S. Lee",
+      "t": "제한된 확인 횟수와 환자 제약을 고려한 상호작용형 임상시험 사전선별: ClarifyTrial",
+      "v": "Korean Society of Medical Informatics (KOSMI) Fall Conference, Gyeongju, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "M. Shin, D. Cho, S. Lee",
+      "t": "Sequential Measurement Decisions for Sedated Patients with ICH",
+      "v": "IEEE Int. Conf. on Automation Science and Engineering (CASE), Shenyang, China"
+    },
+    {
+      "y": "2026",
+      "a": "Y. Choi, S. Lee",
+      "t": "Contrastive Learning Based Video–IMU Multimodal Framework for Repetitive Action Counting and Repetition Interval Detection",
+      "v": "IEEE Int. Conf. on Automation Science and Engineering (CASE), Shenyang, China"
+    },
+    {
+      "y": "2026",
+      "a": "D. Cho, S. Lee",
+      "t": "AI-assisted Identification of Therapeutically Actionable Gene Interactions for Clinical Decision Support in Precision Oncology",
+      "v": "IEEE Int. Conf. on Automation Science and Engineering (CASE), Shenyang, China"
+    },
+    {
+      "y": "2026",
+      "a": "M. Shin, Y. Choi, C. Kim, S.-H. Shin, Y. H. Choi, G. Lee, S. Lee",
+      "t": "Cost-Aware Measurement Scheduling for Sedated ICH Patients using Offline Reinforcement Learning",
+      "v": "Conf. of the International Federation of Operational Research Societies (IFORS), Vienna, Austria"
+    },
+    {
+      "y": "2026",
+      "a": "M. Shin, S. Lee",
+      "t": "Optimizing cost-aware measurement scheduling for sedated ICH patients via patient digital twins",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Spring Conference, Gyeongju, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "Y. Choi, J. Kang, S. Lee",
+      "t": "재활 적용을 고려한 웨어러블 AI 기반 비최대 근력 평가 프레임워크: 다중 모달 Biokinetic 융합을 통한 Submaximal 저항 운동에서의 1RM 추정",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Spring Conference, Gyeongju, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "J. Kang, S. Lee",
+      "t": "이기종 산업용 로봇 파라미터를 위한 시계열 파운데이션 모델을 향하여",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Spring Conference, Gyeongju, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "D. Cho, M. Shin, S. Lee",
+      "t": "생물의학 문헌으로부터 Synthetic Lethality(합성치사)를 추출하기 위한 LLM 기반 프레임워크",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Spring Conference, Gyeongju, Korea"
+    },
+    {
+      "y": "2026",
+      "a": "H. Park, M. Shin, S. Lee",
+      "t": "기기 이질성 대응을 위한 멀티모달 센서 융합 기반 운동 동작 인식 도메인 적응 연구",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Spring Conference, Gyeongju, Korea"
+    },
+    {
+      "y": "2025",
+      "a": "M. Shin, D. Cho, J. Kang, Y. Choi, J. Park, Y. Jo, J. Song, S. Lee",
+      "t": "Detection of Left–Right Imbalances in Resistance Training Using Wearable Sensor",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Fall Conference, Daejeon, Korea"
+    },
+    {
+      "y": "2025",
+      "a": "J. Park, S. Lee",
+      "t": "Multimodal Fusion Approach for Reliable Molecular Toxicity Prediction",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Fall Conference, Daejeon, Korea"
+    },
+    {
+      "y": "2025",
+      "a": "D. Cho, S. Lee",
+      "t": "Instruction Tuning을 활용한 대규모 언어 모델(LLM) 기반 생물의학 분야의 개체명 인식 성능 향상",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Fall Conference, Daejeon, Korea"
+    },
+    {
+      "y": "2025",
+      "a": "M. Shin, K. Ryu, J. Shim, S. Lee",
+      "t": "Modeling Heterogeneity in Prescription Patterns of Controlled Substances Using a Poisson Mixture Model",
+      "v": "Korean Institute of Industrial Engineers (KIIE) Spring Conference, Jeju, Korea"
+    },
+    {
       "y": "2018",
       "a": "S. Lee, E. Nemati, J. Kuang",
       "t": "Configurable Pulmonary-Tuned Privacy Preservation Algorithm for Mobile Devices",
