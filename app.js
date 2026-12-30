@@ -523,7 +523,12 @@ async function init() {
 
   /* Publications */
   $('pub-journal').innerHTML = pubs.journals.map(jItem).join('');
-  $('pub-conf').innerHTML = pubs.conferences.map(cItem).join('');
+  /* Conferences 탭: Peer-Reviewed Proceedings(conferences) / International(intlConferences) / Domestic(domesticConferences) */
+  const intlConfs = pubs.intlConferences || [], domConfs = pubs.domesticConferences || [];
+  const confHead = (t, first) => `<h3 class="sub-head"${first ? ' style="margin-top:8px"' : ''}>${t}</h3>`;
+  $('pub-conf').innerHTML = confHead('Peer-Reviewed Conference Proceedings', true) + pubs.conferences.map(cItem).join('')
+    + (intlConfs.length ? confHead('International Conferences') + intlConfs.map(cItem).join('') : '')
+    + (domConfs.length ? confHead('Domestic Conferences') + domConfs.map(cItem).join('') : '');
   $('pub-prog').innerHTML = pubs.inProgress.map(progItem).join('');
   $('pub-all').innerHTML = pubs.journals.map(jItem).join('') + pubs.conferences.map(cItem).join('');
 
